@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Colagem de 6 vídeos - YouTube</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      min-height: 100vh;
+      padding: 18px;
+    }
+
+    /* --- Novo CSS para a Logo --- */
+    .logo-container {
+      text-align: center; /* Centraliza a imagem */
+      margin-bottom: 18px;
+    }
+
+    .logo-container img {
+      max-width: 150px; /* Define o tamanho máximo da logo */
+      height: auto;
+      display: block; /* Garante que 'margin: auto' funcione para centralizar se fosse um bloco flutuante/inline */
+      margin: 0 auto; /* Centraliza a imagem dentro do seu container */
+    }
+    /* ----------------------------- */
+
+    h1 {
+      text-align: center;
+      margin-bottom: 18px;
+      font-size: 1.3rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%; /* 16:9 */
+      background: #000;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    @media (max-width: 1000px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo-container">
+    <img src="arena2.png" alt="Sua Logo Aqui">
+  </div>
+  <h1>Áreas de Transmissão</h1>
+
+  <div class="grid">
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/-x4-kqByARU?si=PBt_GaX2ZOKhB3HC" title="Area 01" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/nMR5C1IC2wA?si=B78c6bzqyJIC9KmD" title="Area 02" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/THPDLsIHS-k?si=yXGTioxLoay4sj46" title="Area 03" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/V-nql5bu5VI?si=Xy2M32JSvpPGazgL" title="Area 04" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/SWddDHIaM60?si=S58m3WFo3oIkcgVp" title="Area 05" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/msPiE6JQ1Vs?si=mBXIRoge2OJUABkm" title="Area 06" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+
+</body>
+</html>
